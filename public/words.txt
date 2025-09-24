@@ -1,0 +1,99 @@
+CPU
+GPU
+RAM
+Hard Drive
+SSD
+Motherboard
+Monitor
+Keyboard
+Mouse
+Printer
+Speaker
+Microphone
+USB
+Power Supply
+Fan
+Network Card
+Webcam
+Graphics Card
+Laptop
+Server
+Operating System
+Browser
+Compiler
+IDE
+Text Editor
+JavaScript
+Python
+Java
+C++
+HTML
+CSS
+React
+Node.js
+PHP
+MySQL
+API
+Framework
+Debugging
+Version Control
+Git
+Wi-Fi
+Router
+IP Address
+DNS
+Server
+Client
+Cloud
+Bandwidth
+Download
+Upload
+URL
+HTTPS
+Firewall
+Proxy
+VPN
+Virus
+Malware
+Ransomware
+Trojan
+Phishing
+Password
+Encryption
+Hack
+Authentication
+Booting
+Restart
+Sleep Mode
+Update
+Install
+Download
+Upload
+Backup
+Restore
+Click
+Drag and Drop
+Copy-Paste
+Scroll
+Search
+Browse
+File
+Folder
+Database
+Spreadsheet
+Document
+Image
+Video
+Audio
+Cache
+Log
+Emoji
+Meme
+Bug
+Feature
+Shortcut
+Command
+Script
+Algorithm
+Loop
+Debug

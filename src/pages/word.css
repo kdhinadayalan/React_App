@@ -1,0 +1,49 @@
+.current-word {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.time {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.stop-time,
+.next-word {
+  padding: 0.7rem 1.8rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 0.5rem;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.stop-time {
+  background: #e74c3c;
+  color: white;
+}
+
+.stop-time:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.next-word {
+  background: #2ecc71;
+  color: white;
+}
+
+.next-word:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.time-up {
+  color: #e74c3c;
+  font-weight: bold;
+  margin-top: 1rem;
+}
